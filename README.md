@@ -1,12 +1,12 @@
 
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=250&section=header&text=Harsh%20Jangra&fontSize=60&fontColor=C9B6FF&animation=fadeIn&fontAlignY=38&desc=AI%2FML%20Student%20%7C%20Python%20Developer%20%7C%20Builder&descAlignY=56&descSize=18&descColor=A78BFA](https://capsule-render.vercel.app/api?type=waving\&color=0:0f0c29,50:302b63,100:24243e\&height=250\&section=header\&text=Harsh%20Jangra\&fontSize=60\&fontColor=C9B6FF\&animation=fadeIn\&fontAlignY=38\&desc=AI%2FML%20Student%20%7C%20Python%20Developer%20%7C%20Builder\&descAlignY=56\&descSize=18\&descColor=A78BFA)" width="100%"/>
+<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=250&section=header&text=Harsh%20Jangra&fontSize=60&fontColor=C9B6FF&animation=fadeIn&fontAlignY=38&desc=AI%2FML%20Student%20%7C%20Python%20Developer%20%7C%20Builder&descAlignY=56&descSize=18&descColor=A78BFA](https://capsule-render.vercel.app/api?type=waving\&color=0:0f0c29,50:302b63,100:24243e\&height=250\&section=header\&text=Harsh%20Jangra\&fontSize=60\&fontColor=C9B6FF\&animation=fadeIn\&fontAlignY=38\&desc=AI%2FML%20Student%20%7C%20Python%20Developer%20%7C%20Builder\&descAlignY=56\&descSize=18\&descColor=A78BFA)" width="100%"/>
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=B.Tech+AI%2FML+%40+Amity+University;Building+with+Python+and+Machine+Learning;Exploring+RAG+and+Generative+AI;Learning%2C+Building%2C+Improving](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=23\&duration=3000\&pause=1000\&color=A78BFA\&center=true\&vCenter=true\&width=650\&lines=B.Tech+AI%2FML+%40+Amity+University;Building+with+Python+and+Machine+Learning;Exploring+RAG+and+Generative+AI;Learning%2C+Building%2C+Improving)" alt="Typing SVG"/>
+<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=B.Tech+AI%2FML+%40+Amity+University;Building+with+Python+and+Machine+Learning;Exploring+RAG+and+Generative+AI;Learning%2C+Building%2C+Improving](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=23\&duration=3000\&pause=1000\&color=A78BFA\&center=true\&vCenter=true\&width=650\&lines=B.Tech+AI%2FML+%40+Amity+University;Building+with+Python+and+Machine+Learning;Exploring+RAG+and+Generative+AI;Learning%2C+Building%2C+Improving)" alt="Typing SVG"/>
 
-\<br/>
+<br/>
 
 
 \
