@@ -1,194 +1,155 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=250&section=header&text=Harsh%20Jangra&fontSize=60&fontColor=C9B6FF&animation=fadeIn&fontAlignY=38&desc=AI%2FML%20Student%20%7C%20Python%20Developer%20%7C%20Builder&descAlignY=56&descSize=18&descColor=A78BFA" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=250&section=header&text=Harsh%20Jangra&fontSize=60&fontColor=C9B6FF&animation=fadeIn&fontAlignY=38&desc=AI%2FML%20Student%20%7C%20Building%20with%20Code&descAlignY=58&descSize=18" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=B.Tech+AI%2FML+%40+Amity+University;Building+with+Python+and+Machine+Learning;Exploring+RAG+and+Generative+AI;Learning%2C+Building%2C+Improving" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=C9B6FF&center=true&vCenter=true&width=600&lines=Artificial+Intelligence+%26+Machine+Learning;Python+%7C+Machine+Learning+%7C+Deep+Learning;Building+Projects+and+Learning+Every+Day" />
 
-<br/><br/>
+<br/>
 
-<a href="https://linkedin.com/in/harsh-jangra-09a8b3416"><img src="https://img.shields.io/badge/LinkedIn-Connect-6D28D9?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:jangraharsh1984@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-7C3AED?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://github.com/Harsh12100"><img src="https://img.shields.io/badge/GitHub-Profile-4C1D95?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://linkedin.com/in/harsh-jangra-09a8b3416">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="mailto:jangraharsh1984@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+<a href="https://github.com/Harsh12100">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
 </div>
 
 ---
 
-## 👋 About Me
+## 👨‍💻 About Me
 
-I'm a third-year **B.Tech Artificial Intelligence and Machine Learning student** at **Amity University Gurugram** (2024–2028).
-
-I enjoy building practical applications that use machine learning and AI to solve real problems. My work so far includes document question-answering systems, biometric attendance applications, and backend networking projects.
-
-- 🎓 B.Tech in Artificial Intelligence & Machine Learning
-- 🐍 Primarily working with Python.
-- 🤖 Interested in Machine Learning, Deep Learning and Generative AI.
-- 🔍 Exploring Retrieval-Augmented Generation (RAG) and LLM applications.
-- ⚙️ Also learning backend development and Go.
-
-**Current focus:** Strengthening Python, DSA, Machine Learning and Deep Learning fundamentals.
+- 🎓 Third-year B.Tech student in Artificial Intelligence & Machine Learning at Amity University Gurugram.
+- 💻 Interested in Machine Learning, Deep Learning, and Generative AI.
+- 🧠 Working with Python, data analysis, and machine learning concepts.
+- 🚀 Building practical projects to strengthen my technical skills.
+- 📚 Continuously learning and improving through hands-on development.
 
 ---
 
 ## 🛠️ Tech Stack
 
-<div align="center">
+### 💻 Programming Languages
 
-**Languages**
+<p>
+<img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
+<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+</p>
 
-<img src="https://skillicons.dev/icons?i=python,go" />
+### 📊 Libraries & Frameworks
 
-<br/>
+<p>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white" />
+<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
+<img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white" />
+</p>
 
-**Data Science & Machine Learning**
+### ⚙️ Tools & Technologies
 
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
-
-<br/><br/>
-
-**AI & RAG**
-
-<img src="https://img.shields.io/badge/FAISS-Vector_Search-00599C?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Sentence_Transformers-Embeddings-5A45FF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Groq-LLM_API-F55036?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/dlib-Face_Recognition-3776AB?style=for-the-badge"/>
-
-<br/><br/>
-
-**Development & Tools**
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode" />
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
-<img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white"/>
-
-</div>
-
----
-
-## 🧠 Areas of Interest
-
-- **Machine Learning:** Regression, Classification, Model Evaluation and Feature Engineering.
-- **RAG Applications:** Document processing, embeddings, vector search and retrieval.
-- **Computer Vision:** Face recognition and biometric verification.
-- **LLM Applications:** Integrating language models through APIs.
-- **Backend Development:** Python applications and Go networking projects.
+<p>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
+<img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" />
+<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+</p>
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🔹 [DocTalk — RAG-Based PDF Question Answering](https://github.com/Harsh12100/Doctalk)
+### 1. DocTalk — AI PDF Chat Application
 
-An AI-powered application that allows users to ask questions about their PDF documents.
+**Tech:** Python · Streamlit · RAG · FAISS · Sentence Transformers · Groq · Supabase
 
-| Component | Implementation |
-|---|---|
-| Language | Python |
-| Interface | Streamlit |
-| Embeddings | Sentence Transformers |
-| Vector Search | FAISS |
-| LLM | Llama 3.3 70B via Groq |
-| Authentication & History | Supabase |
+- Built an AI-powered application to interact with PDF documents.
+- Implemented document extraction, chunking, and semantic search.
+- Integrated Llama 3.3 70B through Groq for context-aware question answering.
+- Added authentication and chat history using Supabase.
 
-**Key Features**
+🔗 [View Repository](https://github.com/Harsh12100/Doctalk)
 
-- PDF text extraction and chunking.
-- Semantic embeddings and similarity-based retrieval.
-- Context-aware question answering using an LLM.
-- User authentication and chat history.
+### 2. Upastithi — AI-Based Attendance System
 
-### 🔹 [Upastithi — Dual-Biometric Attendance System](https://github.com/Harsh12100/upastithi)
+**Tech:** Python · Streamlit · dlib · Scikit-learn · Resemblyzer · Librosa · Supabase
 
-An attendance application combining face recognition and voice verification.
+- Developed a dual-biometric attendance system using face recognition and voice verification.
+- Used 128-dimensional face embeddings with an SVC classifier.
+- Integrated voice verification using Resemblyzer and Librosa.
+- Built student and teacher portals with attendance records and statistics.
 
-| Component | Implementation |
-|---|---|
-| Language | Python |
-| Interface | Streamlit |
-| Face Recognition | dlib embeddings + SVC classifier |
-| Voice Verification | Resemblyzer + Librosa |
-| Database | Supabase |
-| QR Codes | Segno |
+🔗 [View Repository](https://github.com/Harsh12100/upastithi)
 
-**Key Features**
+### 3. Traffic Gateway — TCP Reverse Proxy & Load Balancer
 
-- Face-based identity recognition.
-- Voice-based identity verification.
-- Student and teacher portals.
-- Attendance records and statistics.
-- Subject enrollment and attendance management.
+**Tech:** Go · TCP · Goroutines · Atomic Operations
 
-### 🔹 [Traffic Gateway — Layer-4 TCP Load Balancer](https://github.com/DevOps-Tally/Kernel_Foundry)
+- Developed a Layer-4 TCP reverse proxy and load balancer.
+- Implemented round-robin load balancing across backend servers.
+- Added periodic backend health checks and automatic recovery.
+- Built as part of a hackathon collaboration.
 
-A collaborative hackathon project implementing a TCP reverse proxy and load balancer in Go.
-
-| Component | Implementation |
-|---|---|
-| Language | Go |
-| Networking | TCP |
-| Concurrency | Goroutines and atomic operations |
-| Load Balancing | Round Robin |
-| Health Monitoring | Periodic backend health checks |
-
-**Key Features**
-
-- Distributes incoming TCP connections across backends.
-- Periodic health checking.
-- Detects backend failures and supports recovery.
-- Concurrent connection handling.
+🔗 [View Repository](https://github.com/DevOps-Tally/Kernel_Foundry)
 
 ---
 
-## 📚 Currently Learning
+## 🌱 Currently Learning
 
 - Deep Learning
 - Data Structures & Algorithms
 - Advanced Python and OOP
-- Generative AI concepts
-- Machine Learning model evaluation
+- Generative AI and LLMs
+- Machine Learning Model Evaluation
 
 ---
 
-## 📊 GitHub Analytics
+## 📊 GitHub Statistics
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Harsh12100&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=8B5CF6&text_color=C9D1D9" width="49%"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Harsh12100&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9" width="49%"/>
+<img src="https://github-readme-stats.vercel.app/api?username=Harsh12100&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" />
 
-<br/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Harsh12100&layout=compact&theme=tokyonight&hide_border=true" height="165" />
 
-<img src="https://streak-stats.demolab.com?user=Harsh12100&theme=tokyonight&hide_border=true&background=0D1117&ring=8B5CF6&fire=A78BFA&currStreakLabel=A78BFA" width="70%"/>
+<img src="https://streak-stats.demolab.com?user=Harsh12100&theme=tokyonight&hide_border=true" width="65%" />
 
 </div>
 
 ---
 
-## 🏆 GitHub Contribution Activity
+## 📈 Contribution Activity
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Harsh12100&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=A78BFA&line=8B5CF6&point=C9B6FF" width="95%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Harsh12100&theme=tokyo-night&hide_border=true" width="100%" />
 
 </div>
 
 ---
 
-## 📬 Connect With Me
+## 🤝 Let's Connect
 
 <div align="center">
 
-<a href="mailto:jangraharsh1984@gmail.com"><img src="https://img.shields.io/badge/Gmail-Contact-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://linkedin.com/in/harsh-jangra-09a8b3416"><img src="https://img.shields.io/badge/LinkedIn-Connect-6D28D9?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://github.com/Harsh12100"><img src="https://img.shields.io/badge/GitHub-Follow-4C1D95?style=for-the-badge&logo=github&logoColor=white"/></a>
+I'm always interested in connecting with people working in AI, ML, and technology.
+
+<a href="mailto:jangraharsh1984@gmail.com">📧 Email</a> •
+<a href="https://linkedin.com/in/harsh-jangra-09a8b3416">LinkedIn</a> •
+<a href="https://github.com/Harsh12100">GitHub</a>
 
 <br/><br/>
 
-*"Learn by building. Improve by experimenting."*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=100&section=footer" width="100%" />
 
 </div>
