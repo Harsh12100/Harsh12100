@@ -131,11 +131,8 @@
 ## 📈 Contribution Activity
 
 <div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Harsh12100&theme=tokyo-night&hide_border=true" width="100%" />
-
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Harsh12100&bg_color=1a1b27&color=C9B6FF&line=7F7FFF&point=FFFFFF&area=true&hide_border=true" width="100%" alt="GitHub Contribution Graph" />
 </div>
-
 ---
 
 ## 🤝 Let's Connect
