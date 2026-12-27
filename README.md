@@ -128,11 +128,17 @@
 
 ---
 
+
 ## 📈 Contribution Activity
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Harsh12100&bg_color=1a1b27&color=C9B6FF&line=7F7FFF&point=FFFFFF&area=true&hide_border=true" width="100%" alt="GitHub Contribution Graph" />
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=Harsh12100&bg_color=1a1b27&color=C9B6FF&line=7F7FFF&point=FFFFFF&area=true&hide_border=true"
+    width="100%"
+    alt="Harsh's GitHub Contribution Graph"
+  />
 </div>
+
 ---
 
 ## 🤝 Let's Connect
@@ -147,6 +153,11 @@ I'm always interested in connecting with people working in AI, ML, and technolog
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=100&section=footer" width="100%" />
+<img
+  src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=100&section=footer"
+  width="100%"
+  alt="Footer"
+ />
 
 </div>
+
